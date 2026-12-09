@@ -2,4 +2,4 @@
 def greet(name):
     return 'Hi, ' + name + '!'
 
-print('Hello, class')
+print('Hello, class and world')
