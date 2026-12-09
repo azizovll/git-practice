@@ -1,3 +1,4 @@
+# Main program file
 def greet(name):
     return 'Hi, ' + name + '!'
 
